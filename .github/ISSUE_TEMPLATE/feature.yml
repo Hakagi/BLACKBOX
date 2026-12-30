@@ -1,0 +1,14 @@
+name: Suggest a feature
+description: Describe a gaming problem you want BLACKBOX to help investigate.
+title: "[Idea] "
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What question should BLACKBOX help you answer?
+    validations:
+      required: true
+  - type: textarea
+    id: test
+    attributes:
+      label: How would you check that it works on a low-end PC?

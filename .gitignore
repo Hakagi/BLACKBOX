@@ -1,0 +1,13 @@
+/target/
+/dist/
+*.exe
+*.pdb
+*.zip
+*.etl
+*.dmp
+*.csv
+!Examples/*.csv
+__pycache__/
+.vscode/
+.idea/
+.env

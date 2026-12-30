@@ -1,0 +1,25 @@
+name: Report a bug
+description: Something failed, a reading looks wrong or a game became less smooth.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: Use synthetic examples when possible. Remove personal paths, account names and logs. For a vulnerability, follow SECURITY.md.
+  - type: input
+    id: version
+    attributes:
+      label: BLACKBOX version and Windows build
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: What happened and what did you expect?
+      description: List the steps, the active tool, the timing mode and whether the HUD was on.
+    validations:
+      required: true
+  - type: textarea
+    id: hardware
+    attributes:
+      label: Optional hardware and comparison
+      description: For a slowdown, include CPU, GPU, driver, window mode and what happened when you exited from the tray.
