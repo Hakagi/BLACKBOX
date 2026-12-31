@@ -2,9 +2,9 @@
 
 # BLACKBOX
 
-**Did that settings change actually fix the stutter?** BLACKBOX helps PC players check. Play the same route twice, compare the slow frames and see what else was happening on your PC. Made by ChatGPT and built in Rust to stay lightweight.
+**Did that settings change actually fix the stutter?** BLACKBOX helps PC players check. Play the same route twice, compare the slow frames and see what else was happening on your PC. Built in Rust to stay lightweight.
 
-**[Download for Windows x64](https://github.com/Hakagi/BLACKBOX/releases/download/v1.0.0/BLACKBOX-v1.0.0-win64.zip)**  ·  [Release notes and checksums](https://github.com/Hakagi/BLACKBOX/releases/latest)  ·  [Full guide](README.txt)  ·  [Report a bug](https://github.com/Hakagi/BLACKBOX/issues/new/choose)
+**[Download for Windows x64](https://github.com/Hakagi/BLACKBOX/releases/download/v1.0.1/BLACKBOX-v1.0.1-win64.zip)**  ·  [Release notes and checksums](https://github.com/Hakagi/BLACKBOX/releases/latest)  ·  [Full guide](README.txt)  ·  [Report a bug](https://github.com/Hakagi/BLACKBOX/issues/new/choose)
 
 Windows 10/11 x64 • Portable • MIT licensed • Local recording • No account
 
@@ -43,7 +43,7 @@ The foreground executable name stays in local session memory. BLACKBOX doesn't r
 The Windows binaries are unsigned. Compare the result below to the separate `.sha256` file for the same release. Leave security software on.
 
 ```powershell
-Get-FileHash .\BLACKBOX-v1.0.0-win64.zip -Algorithm SHA256
+Get-FileHash .\BLACKBOX-v1.0.1-win64.zip -Algorithm SHA256
 ```
 
 ## Build or contribute

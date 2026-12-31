@@ -51,18 +51,18 @@ fn main() {
         dir.join("app.rc"),
         r#"1 ICON "app.ico"
 1 VERSIONINFO
- FILEVERSION 1,0,0,0
- PRODUCTVERSION 1,0,0,0
+ FILEVERSION 1,0,1,0
+ PRODUCTVERSION 1,0,1,0
  FILETYPE 1
  BEGIN
  BLOCK "StringFileInfo"
  BEGIN
  BLOCK "040904B0"
  BEGIN
- VALUE "FileDescription", "BLACKBOX Windows 1.0.0\0"
+ VALUE "FileDescription", "BLACKBOX Windows 1.0.1\0"
  VALUE "ProductName", "BLACKBOX\0"
- VALUE "ProductVersion", "1.0.0\0"
- VALUE "FileVersion", "1.0.0.0\0"
+ VALUE "ProductVersion", "1.0.1\0"
+ VALUE "FileVersion", "1.0.1.0\0"
  END
  END
  BLOCK "VarFileInfo"

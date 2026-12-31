@@ -341,7 +341,7 @@ impl Draw {
         if !touring {
             self.button(15, 639, 180, "Settings & About", Action::Tab(7), tab == 7);
         }
-        self.text(22, 678, 170, 14, MUT, "1.0.0   /   WINDOWS");
+        self.text(22, 678, 170, 14, MUT, "1.0.1   /   WINDOWS");
         if touring {
             self.text(20, 449, 175, 14, MUT, "1 – 6    Jump to a step");
         } else {
@@ -688,14 +688,14 @@ impl App {
             d.text(645, y + 6, 473, 16, MUT, hint);
         }
         d.panel(238, 443, 894, 215, 0x102129, 0x29606a);
-        d.text(264, 455, 825, 22, FG, "About BLACKBOX    /    1.0.0");
+        d.text(264, 455, 825, 22, FG, "About BLACKBOX    /    1.0.1");
         d.text(
             264,
             491,
             839,
             17,
             FG,
-            "Made by ChatGPT to help PC players investigate stutters and compare game settings.",
+            "Investigate stutters, compare game settings and see how your frame times change.",
         );
         d.text(264,524,843,17,MUT,"Built in Rust to stay lightweight. Local recording, bounded history and an optional HUD.");
         d.text(
@@ -2140,7 +2140,7 @@ pub fn run() {
         let h = CreateWindowExW(
             0,
             CLASS,
-            w!("BLACKBOX   /   Game diagnostics     •     1.0.0"),
+            w!("BLACKBOX   /   Game diagnostics     •     1.0.1"),
             style,
             (r.right + r.left - width) / 2,
             (r.top + r.bottom - height) / 2,

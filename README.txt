@@ -1,7 +1,7 @@
-BLACKBOX   /   Windows x64   /   1.0.0
+BLACKBOX   /   Windows x64   /   1.0.1
 ===================================================================================
 
-Made by ChatGPT. Built in Rust to stay lightweight.
+Built in Rust to stay lightweight.
 BLACKBOX helps PC players investigate stutters, review the last minute of
 system activity and test whether changing one setting improves frame pacing.
 https://github.com/Hakagi/BLACKBOX

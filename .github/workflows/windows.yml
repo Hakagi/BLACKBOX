@@ -39,7 +39,7 @@ jobs:
           python tools/package.py
           if ($LASTEXITCODE) { exit $LASTEXITCODE }
           $folder = Join-Path $env:RUNNER_TEMP 'BLACKBOX test'
-          Expand-Archive -LiteralPath 'dist/BLACKBOX-v1.0.0-win64.zip' -DestinationPath $folder
+          Expand-Archive -LiteralPath 'dist/BLACKBOX-v1.0.1-win64.zip' -DestinationPath $folder
           & (Join-Path $folder 'tools/Check-Windows.ps1') -Seconds 10
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
         with:
@@ -53,7 +53,7 @@ jobs:
     if: >-
       github.repository == 'Hakagi/BLACKBOX' && github.ref == 'refs/heads/main' &&
       (github.event_name == 'workflow_dispatch' ||
-      (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Release v1.0.0')))
+      (github.event_name == 'push' && startsWith(github.event.head_commit.message, 'Release v1.0.1')))
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -68,14 +68,14 @@ jobs:
         with:
           name: windows-portable
           path: dist
-      - run: cd dist && sha256sum --check BLACKBOX-v1.0.0-win64.zip.sha256
+      - run: cd dist && sha256sum --check BLACKBOX-v1.0.1-win64.zip.sha256
       - uses: actions/attest@1e69f48acb82d1966a394da916b4c1698aa569d6
         with:
-          subject-path: dist/BLACKBOX-v1.0.0-win64.zip
+          subject-path: dist/BLACKBOX-v1.0.1-win64.zip
           create-storage-record: false
       - name: Create versioned GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create v1.0.0 dist/BLACKBOX-v1.0.0-win64.zip dist/BLACKBOX-v1.0.0-win64.zip.sha256 \
-            --target "$GITHUB_SHA" --title "BLACKBOX 1.0.0 · Windows x64" --notes-file RELEASE.md --latest
+          gh release create v1.0.1 dist/BLACKBOX-v1.0.1-win64.zip dist/BLACKBOX-v1.0.1-win64.zip.sha256 \
+            --target "$GITHUB_SHA" --title "BLACKBOX 1.0.1 · Windows x64" --notes-file RELEASE.md --latest
